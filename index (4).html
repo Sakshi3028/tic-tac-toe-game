@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sheet">
+  <header>
+    <h1>Tic&#8209;Tac&#8209;Toe</h1>
+    <div class="tag">Three in a row wins</div>
+  </header>
+
+  <div class="modes">
+    <button class="mode-btn active" data-mode="ai">Vs Computer</button>
+    <button class="mode-btn" data-mode="human">Vs Player 2</button>
+  </div>
+
+  <div class="status-bar">
+    <div id="status">Your move &mdash; pick a square</div>
+    <div class="scores">
+      <span>X <b id="scoreX">0</b></span>
+      <span>O <b id="scoreO">0</b></span>
+      <span>Draws <b id="scoreD">0</b></span>
+    </div>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <footer>
+    <div class="turn-indicator" id="turnIndicator">X goes first</div>
+    <button class="reset-btn" id="resetBtn">New game</button>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
